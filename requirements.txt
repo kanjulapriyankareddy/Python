@@ -6,3 +6,5 @@ tensorflow
 keras
 pytorch
 scikit-learn
+fastapi
+uvicorn 
